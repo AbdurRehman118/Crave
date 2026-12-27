@@ -1,0 +1,568 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10090c">
+<title>CRAVÉ | Where Indulgence Meets Intention</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --black:#10090c;
+ --wine:#260d18;
+ --wine2:#351321;
+ --wine3:#4a2030;
+ --brown:#211512;
+ --gold:#c6a36c;
+ --gold-light:#ead1a5;
+ --champagne:#dfc18c;
+ --metallic:#b9955e;
+ --cream:#eee1ce;
+ --ivory:#f1e6d4;
+ --soft-ivory:#d9c8b2;
+ --line:rgba(198,163,108,.27);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;background:var(--black);color:var(--cream);font-family:'DM Sans',sans-serif;letter-spacing:.12px}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+::selection{background:var(--champagne);color:var(--wine)}
+.eyebrow{font-size:9px;letter-spacing:3.8px;text-transform:uppercase;color:var(--champagne)}
+.gold-rule{width:65px;height:1px;background:linear-gradient(90deg,var(--champagne),rgba(223,193,140,.15));margin:25px 0}
+
+header{
+ position:sticky;top:0;z-index:50;
+ background:rgba(16,9,12,.97);
+ border-bottom:1px solid rgba(223,193,140,.32);
+ box-shadow:0 8px 35px rgba(0,0,0,.2);
+ backdrop-filter:blur(16px);
+}
+.nav{max-width:1400px;margin:auto;padding:19px 6%;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:'Cormorant Garamond',serif;font-size:35px;font-weight:600;letter-spacing:6px;color:var(--ivory);text-shadow:0 0 25px rgba(198,163,108,.12)}
+.brand span{color:var(--champagne)}
+.nav-links{display:flex;align-items:center;gap:25px}
+.nav-links a{font-size:9px;text-transform:uppercase;letter-spacing:2px;color:#d4c1ab;transition:.3s}
+.nav-links a:hover{color:var(--champagne);letter-spacing:2.5px}
+.nav-actions{display:flex;gap:12px;align-items:center}
+.bag-button{background:transparent;border:1px solid var(--champagne);color:var(--ivory);padding:12px 17px;font-size:9px;letter-spacing:1.5px;transition:.3s}
+.bag-button span{color:var(--champagne);margin-left:5px}
+.bag-button:hover{background:var(--champagne);color:var(--black)}
+.bag-button:hover span{color:var(--black)}
+.menu-button{display:none;background:none;border:1px solid var(--line);color:var(--ivory);padding:10px}
+
+.hero{
+ min-height:790px;display:flex;align-items:center;position:relative;overflow:hidden;
+ background:
+ radial-gradient(ellipse at 78% 48%,rgba(111,48,69,.42),transparent 38%),
+ radial-gradient(ellipse at 10% 100%,rgba(92,44,35,.22),transparent 38%),
+ linear-gradient(115deg,#10090c 0%,#260d18 55%,#351522 100%);
+}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(223,193,140,.2);border-radius:50%}
+.hero:before{width:690px;height:690px;right:-120px;top:45px}
+.hero:after{width:510px;height:510px;right:-30px;top:135px;border-color:rgba(241,230,212,.13)}
+.hero-inner{max-width:1400px;width:100%;margin:auto;padding:130px 10%;position:relative;z-index:2}
+.hero-overline{margin-bottom:35px;color:var(--champagne)}
+.hero h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(105px,16vw,205px);letter-spacing:15px;line-height:.73;margin:0;color:var(--ivory);text-shadow:0 12px 50px rgba(0,0,0,.35)}
+.hero h1 span{color:var(--champagne)}
+.hero-subtitle{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(27px,3.2vw,40px);color:var(--ivory);margin:37px 0 15px}
+.hero-copy{font-size:12px;font-weight:300;line-height:2.25;color:#d2c1ad;max-width:430px}
+.hero-bottom{display:flex;align-items:center;gap:24px;margin-top:35px}
+.primary-link{display:inline-flex;align-items:center;gap:25px;border:1px solid var(--champagne);padding:17px 25px;color:var(--ivory);font-size:9px;letter-spacing:2px;text-transform:uppercase;transition:.35s}
+.primary-link:hover{background:var(--champagne);color:#211016;box-shadow:0 8px 30px rgba(198,163,108,.18)}
+.primary-link span{font-size:17px;color:var(--champagne)}
+.primary-link:hover span{color:#211016}
+.hero-caption{position:absolute;bottom:43px;right:8%;font-family:'Cormorant Garamond',serif;font-size:18px;font-style:italic;color:var(--champagne);z-index:2}
+.hero-index{position:absolute;left:4%;bottom:44px;font-size:9px;letter-spacing:3px;color:#b39a7d;writing-mode:vertical-rl}
+
+.section{position:relative;overflow:hidden}
+.section-inner{max-width:1300px;margin:auto;padding:125px 7%}
+.section-heading{text-align:center;margin:0 auto 75px}
+.section-heading h2{font-family:'Cormorant Garamond',serif;font-size:clamp(51px,6.5vw,84px);font-weight:500;line-height:.95;color:var(--ivory);margin:17px 0;letter-spacing:-1px}
+.section-heading p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#d5bd9c;margin:14px 0}
+
+.about{
+ background:
+ radial-gradient(ellipse at 15% 40%,rgba(91,37,52,.24),transparent 40%),
+ linear-gradient(120deg,#211016,#170d10 70%,#29131c);
+}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:85px;align-items:center}
+.about-emblem{
+ height:440px;position:relative;
+ background:radial-gradient(ellipse at center,rgba(112,57,72,.5),transparent 65%),linear-gradient(145deg,#492333,#201017 78%);
+ border:1px solid rgba(223,193,140,.55);
+ box-shadow:0 30px 70px rgba(0,0,0,.24);
+ display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;
+}
+.about-emblem:before{content:"";position:absolute;inset:20px;border:1px solid rgba(223,193,140,.65)}
+.about-emblem:after{content:"";position:absolute;inset:35px;border:1px solid rgba(241,230,212,.22)}
+.emblem-word{font-family:'Cormorant Garamond',serif;font-size:88px;letter-spacing:10px;color:var(--champagne);position:relative;z-index:1;text-shadow:0 5px 30px rgba(198,163,108,.16)}
+.emblem-caption{font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic;max-width:230px;position:relative;z-index:1;color:var(--ivory)}
+.about-copy h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(39px,4.5vw,57px);line-height:1.04;color:var(--ivory);margin:18px 0 24px}
+.about-copy p{font-size:12px;font-weight:300;line-height:2.3;color:#d2c1ad;margin:14px 0}
+.signature{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--champagne);font-size:23px;margin-top:28px}
+
+.collection{
+ background:
+ radial-gradient(ellipse at 50% 0%,rgba(92,35,53,.25),transparent 45%),
+ linear-gradient(155deg,#140b0f,#260e19 60%,#1b1013);
+}
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.product{min-width:0;background:rgba(255,255,255,.012);border:1px solid rgba(223,193,140,.25);padding:10px;transition:transform .4s,border-color .4s,box-shadow .4s}
+.product:hover{transform:translateY(-7px);border-color:rgba(223,193,140,.8);box-shadow:0 24px 55px rgba(0,0,0,.3)}
+.product-image{height:405px;position:relative;overflow:hidden;background:#211310}
+.crop{position:absolute;inset:0;background-image:url("./image(4)(1).webp");background-repeat:no-repeat;background-size:300% 100%;transition:transform .9s}
+.product:hover .crop{transform:scale(1.055)}
+.crop-one{background-position:0% center}
+.crop-two{background-position:50% center}
+.crop-three{background-position:100% center}
+.image-index{position:absolute;top:17px;left:18px;font-family:'Cormorant Garamond',serif;font-size:18px;color:white;text-shadow:0 1px 8px #000}
+.product-content{padding:25px 13px 14px}
+.product h3{font-family:'Cormorant Garamond',serif;font-size:39px;font-weight:500;color:var(--ivory);margin:0}
+.product-description{font-size:11px;line-height:2.05;color:#c7b29e;min-height:46px;margin:12px 0 20px}
+.product-title-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.product-price{font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--champagne)}
+.product-weight{font-size:9px;letter-spacing:1.8px;color:var(--soft-ivory)}
+.product-divider{height:1px;background:rgba(223,193,140,.35);margin:17px 0}
+.ingredient-toggle{width:100%;display:flex;justify-content:space-between;align-items:center;border:0;background:none;color:var(--champagne);font-size:9px;letter-spacing:2px;text-transform:uppercase;padding:10px 0 17px}
+.ingredient-copy{display:none;font-size:11px;line-height:2.1;color:var(--ivory);padding-bottom:16px}
+.ingredient-copy.open{display:block}
+.add-button{width:100%;border:1px solid var(--champagne);background:transparent;color:var(--ivory);padding:16px;font-size:9px;letter-spacing:2px;text-transform:uppercase;transition:.35s}
+.add-button:hover{background:var(--champagne);color:#1b0e12;box-shadow:0 8px 25px rgba(198,163,108,.13)}
+
+.transparency{
+ background:
+ radial-gradient(ellipse at 85% 50%,rgba(91,40,54,.22),transparent 45%),
+ linear-gradient(130deg,#1b0e13,#301621 55%,#190e11);
+}
+.trans-intro{max-width:610px;margin:-27px auto 60px;text-align:center;font-size:12px;line-height:2;color:#d2c1ad;font-weight:300}
+.trans-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(223,193,140,.45);border-bottom:1px solid rgba(223,193,140,.45)}
+.trans-item{padding:43px 44px;border-bottom:1px solid var(--line);transition:background .3s}
+.trans-item:hover{background:rgba(255,255,255,.018)}
+.trans-item:nth-child(odd){border-right:1px solid var(--line)}
+.trans-item:nth-last-child(-n+2){border-bottom:0}
+.trans-number{font-family:'Cormorant Garamond',serif;color:var(--champagne);font-size:19px}
+.trans-item h3{font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:500;color:var(--ivory);margin:9px 0}
+.trans-item p{font-size:11px;line-height:2.1;color:#d0bdab;margin:7px 0}
+.trans-item strong{color:var(--champagne);font-weight:500}
+.trans-note{text-align:center;color:#d5bd9c;font-size:9px;letter-spacing:.5px;line-height:1.9;margin:27px auto 0;max-width:650px}
+
+.ticket-section{
+ background:radial-gradient(ellipse at center,rgba(94,42,56,.2),transparent 55%),#140c0f;
+}
+.ticket-frame{max-width:980px;margin:auto;padding:15px;border:1px solid var(--champagne);position:relative;box-shadow:0 30px 80px rgba(0,0,0,.28)}
+.ticket-inside{
+ padding:85px 35px;text-align:center;border:1px solid rgba(223,193,140,.55);
+ background:radial-gradient(ellipse at 50% 35%,rgba(117,65,77,.45),transparent 60%),linear-gradient(145deg,#3b2029,#211116);
+ position:relative;
+}
+.ticket-inside:before{content:"";position:absolute;inset:13px;border:1px solid rgba(241,230,212,.12);pointer-events:none}
+.ticket-seal{width:78px;height:78px;border:1px solid var(--champagne);border-radius:50%;display:grid;place-items:center;margin:auto;font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--champagne);box-shadow:0 0 35px rgba(198,163,108,.1)}
+.ticket-inside h2{font-family:'Cormorant Garamond',serif;font-size:clamp(54px,7vw,88px);font-weight:500;color:var(--ivory);margin:23px 0;letter-spacing:-1px}
+.ticket-inside p{max-width:500px;margin:0 auto 28px;font-size:11px;line-height:2.2;color:#e0cfba}
+.ticket-button{background:transparent;border:1px solid var(--champagne);padding:17px 29px;color:var(--ivory);font-size:9px;letter-spacing:2.3px;text-transform:uppercase;transition:.3s}
+.ticket-button:hover{background:var(--champagne);color:#211016;box-shadow:0 8px 30px rgba(198,163,108,.18)}
+.ticket-reveal{display:none;max-width:490px;margin:24px auto 0;padding:20px;border-top:1px solid var(--line);font-family:'Cormorant Garamond',serif;font-size:23px;font-style:italic;color:var(--champagne)}
+.ticket-reveal.open{display:block}
+
+.shop{
+ background:
+ radial-gradient(ellipse at 15% 15%,rgba(101,42,57,.22),transparent 40%),
+ linear-gradient(135deg,#1b0e12,#301721 60%,#160d10);
+}
+.shop-intro{max-width:600px;margin:-30px auto 55px;text-align:center;color:#d2c1ad;font-size:12px;line-height:2}
+.shop-layout{display:grid;grid-template-columns:1fr 340px;gap:40px;align-items:start}
+.shop-list{border-top:1px solid rgba(223,193,140,.45)}
+.shop-row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:24px;padding:27px 9px;border-bottom:1px solid rgba(198,163,108,.25);transition:background .3s,padding .3s}
+.shop-row:hover{background:rgba(255,255,255,.018);padding-left:16px;padding-right:16px}
+.shop-row h3{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--ivory);margin:0 0 5px}
+.shop-row p{font-size:10px;color:#c6b09d;margin:0;line-height:1.9}
+.shop-row .shop-price{font-family:'Cormorant Garamond',serif;font-size:25px;color:var(--champagne);white-space:nowrap}
+.shop-row button{background:transparent;border:1px solid var(--champagne);color:var(--ivory);padding:13px 17px;font-size:9px;letter-spacing:1px;text-transform:uppercase;white-space:nowrap;transition:.3s}
+.shop-row button:hover{background:var(--champagne);color:#1b0e12}
+.cart-panel{
+ background:radial-gradient(ellipse at top right,rgba(120,67,77,.23),transparent 55%),linear-gradient(145deg,#432332,#211218);
+ border:1px solid rgba(223,193,140,.65);padding:32px;position:sticky;top:92px;
+ box-shadow:0 22px 55px rgba(0,0,0,.25);
+}
+.cart-panel h3{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:500;color:var(--ivory);margin:10px 0 20px}
+.cart-items{border-top:1px solid var(--line);padding-top:10px}
+.empty-cart{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;color:#c4ad9b;padding:18px 0}
+.cart-line{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid rgba(198,163,108,.22);font-size:10px;color:var(--ivory);line-height:1.8}
+.cart-line small{display:block;color:#c4ad9b;margin-top:5px}
+.cart-line-actions{display:flex;align-items:center;gap:7px;margin-top:5px}
+.cart-line-actions button{border:1px solid var(--line);background:transparent;color:var(--champagne);padding:3px 8px}
+.cart-total{display:flex;justify-content:space-between;align-items:center;font-family:'Cormorant Garamond',serif;font-size:25px;color:var(--ivory);padding:20px 0;border-top:1px solid var(--line);margin-top:10px}
+.cart-total span:last-child{color:var(--champagne)}
+.checkout{width:100%;background:var(--champagne);color:#211016;border:1px solid var(--champagne);padding:17px;font-size:9px;letter-spacing:1.8px;text-transform:uppercase;transition:.3s}
+.checkout:hover:not(:disabled){background:transparent;color:var(--champagne);box-shadow:0 8px 30px rgba(198,163,108,.16)}
+.checkout:disabled{opacity:.45;cursor:not-allowed}
+.cart-disclaimer{font-size:9px;line-height:2;color:#c5ad98;margin:13px 0 0}
+
+footer{background:#0d080a;border-top:1px solid rgba(223,193,140,.45)}
+.footer-inner{max-width:1300px;margin:auto;padding:43px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer-brand{font-family:'Cormorant Garamond',serif;font-size:34px;letter-spacing:5px;color:var(--ivory)}
+.footer-brand span{color:var(--champagne)}
+.footer-copy{font-size:9px;letter-spacing:2px;color:var(--soft-ivory)}
+.footer-top{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--champagne)}
+.toast{position:fixed;right:24px;bottom:24px;z-index:100;background:#321923;border:1px solid var(--champagne);padding:15px 20px;color:var(--ivory);font-size:11px;opacity:0;transform:translateY(12px);transition:.25s;pointer-events:none;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.toast.show{opacity:1;transform:translateY(0)}
+
+@media(max-width:950px){
+ .nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:#1d1014;padding:25px 8%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+ .nav-links.open{display:flex}
+ .menu-button{display:block}
+ .shop-layout{grid-template-columns:1fr}
+ .cart-panel{position:static}
+}
+@media(max-width:720px){
+ .hero{min-height:690px}
+ .hero-inner{padding:90px 8%}
+ .hero h1{font-size:78px;letter-spacing:5px}
+ .hero-caption{right:8%;bottom:22px;font-size:15px}
+ .hero-index{display:none}
+ .section-inner{padding:88px 7%}
+ .section-heading{margin-bottom:55px}
+ .about-grid{grid-template-columns:1fr;gap:38px}
+ .about-emblem{height:300px}
+ .products{grid-template-columns:1fr;max-width:480px;margin:auto;gap:42px}
+ .product{padding:8px}
+ .product-image{height:390px}
+ .product-content{padding:23px 10px 12px}
+ .trans-grid{grid-template-columns:1fr}
+ .trans-item,.trans-item:nth-child(odd){border-right:0;border-bottom:1px solid var(--line)}
+ .trans-item:last-child{border-bottom:0}
+ .trans-item:nth-last-child(2){border-bottom:1px solid var(--line)}
+ .ticket-inside{padding:58px 20px}
+ .shop-row{grid-template-columns:1fr auto;gap:12px}
+ .shop-row button{grid-column:1/-1;width:100%}
+}
+@media(max-width:430px){
+ .brand{font-size:26px;letter-spacing:3px}
+ .nav{padding-left:5%;padding-right:5%}
+ .hero h1{font-size:67px;letter-spacing:3px}
+ .product-image{height:340px}
+ .trans-item{padding:28px 20px}
+ .cart-panel{padding:22px}
+}
+</style>
+</head>
+
+<body>
+<header>
+<nav class="nav">
+ <a class="brand" href="#home">CRAV<span>É</span></a>
+ <div class="nav-links" id="navLinks">
+  <a href="#home">Home</a>
+  <a href="#about">About us</a>
+  <a href="#collection">The collection</a>
+  <a href="#transparency">Transparency</a>
+  <a href="#ticket">Golden ticket</a>
+  <a href="#shop">Shop</a>
+ </div>
+ <div class="nav-actions">
+  <a class="bag-button" href="#shop">MY BAG <span id="bagCount">0</span></a>
+  <button class="menu-button" id="menuButton" aria-label="Toggle menu">MENU</button>
+ </div>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-index">EST. WITH INTENTION</div>
+ <div class="hero-inner">
+  <div class="eyebrow hero-overline">An indulgence of its own</div>
+  <h1>CRAV<span>É</span></h1>
+  <p class="hero-subtitle">Where Indulgence Meets Intention.</p>
+  <div class="gold-rule"></div>
+  <p class="hero-copy">Chocolate, thoughtfully reimagined. A collection of distinctive flavours, carefully considered ingredients and little moments made to be savoured.</p>
+  <div class="hero-bottom">
+   <a class="primary-link" href="#collection">Explore the collection <span>↗</span></a>
+  </div>
+ </div>
+ <div class="hero-caption">An art of indulgence.</div>
+</section>
+
+<section class="section about" id="about">
+<div class="section-inner">
+ <div class="section-heading">
+  <div class="eyebrow">The story behind CRAVÉ</div>
+  <h2>More Than Chocolate.</h2>
+  <p>A little thought behind every indulgence.</p>
+ </div>
+ <div class="about-grid">
+  <div class="about-emblem">
+   <div class="eyebrow">The CRAVÉ philosophy</div>
+   <div class="emblem-word">CRAVÉ</div>
+   <p class="emblem-caption">Thoughtfully imagined. Beautifully enjoyed.</p>
+  </div>
+  <div class="about-copy">
+   <div class="eyebrow">Our story</div>
+   <h3>Indulgence deserves a little intention.</h3>
+   <p>CRAVÉ began with a simple thought: what if chocolate could be an experience worth slowing down for?</p>
+   <p>We bring together familiar comfort and considered ingredient choices, creating a collection with its own character. Each flavour has a distinct personality — from the deep simplicity of Midnight Velvet to the delicate fruitiness of Berry Eclipse.</p>
+   <p>Our approach is simple: celebrate the pleasure of chocolate, be thoughtful about what goes into it, and let every detail feel considered.</p>
+   <div class="signature">The art of enjoying more thoughtfully.</div>
+  </div>
+ </div>
+</div>
+</section>
+
+<section class="section collection" id="collection">
+<div class="section-inner">
+ <div class="section-heading">
+  <div class="eyebrow">Three signatures · One collection</div>
+  <h2>The Chocolate Collection.</h2>
+  <p>Discover your kind of indulgence.</p>
+ </div>
+ <div class="products">
+  <article class="product">
+   <div class="product-image"><div class="crop crop-one"></div><div class="image-index">NO. 01</div></div>
+   <div class="product-content">
+    <h3>Midnight Velvet</h3>
+    <p class="product-description">Deep cocoa character meets the gentle richness of dates and pumpkin seeds. Beautifully understated.</p>
+    <div class="product-title-row"><span class="product-price">AED 20</span><span class="product-weight">80G · PER BAR</span></div>
+    <div class="product-divider"></div>
+    <button class="ingredient-toggle" aria-expanded="false">Key ingredients <span>＋</span></button>
+    <div class="ingredient-copy"><strong>Cocoa · Pumpkin seeds · Dates</strong><br>A considered combination that lets the cocoa take centre stage.</div>
+    <button class="add-button" data-add="Midnight Velvet">Add to bag · AED 20</button>
+   </div>
+  </article>
+
+  <article class="product">
+   <div class="product-image"><div class="crop crop-two"></div><div class="image-index">NO. 02</div></div>
+   <div class="product-content">
+    <h3>Golden Crunch</h3>
+    <p class="product-description">A satisfying contrast of rich cocoa and roasted almonds, bringing texture to every bite.</p>
+    <div class="product-title-row"><span class="product-price">AED 20</span><span class="product-weight">80G · PER BAR</span></div>
+    <div class="product-divider"></div>
+    <button class="ingredient-toggle" aria-expanded="false">Key ingredients <span>＋</span></button>
+    <div class="ingredient-copy"><strong>Cocoa · Roasted almonds · Dates</strong><br>Contains almonds. A signature made for those who love a little crunch.</div>
+    <button class="add-button" data-add="Golden Crunch">Add to bag · AED 20</button>
+   </div>
+  </article>
+
+  <article class="product">
+   <div class="product-image"><div class="crop crop-three"></div><div class="image-index">NO. 03</div></div>
+   <div class="product-content">
+    <h3>Berry Eclipse</h3>
+    <p class="product-description">A fruit-led twist on chocolate, with freeze-dried berries and rich cocoa.</p>
+    <div class="product-title-row"><span class="product-price">AED 20</span><span class="product-weight">80G · PER BAR</span></div>
+    <div class="product-divider"></div>
+    <button class="ingredient-toggle" aria-expanded="false">Key ingredients <span>＋</span></button>
+    <div class="ingredient-copy"><strong>Cocoa · Freeze-dried berries · Vitamin D-fortified milk powder</strong><br>Contains milk. A playful balance of fruit and cocoa.</div>
+    <button class="add-button" data-add="Berry Eclipse">Add to bag · AED 20</button>
+   </div>
+  </article>
+ </div>
+</div>
+</section>
+
+<section class="section transparency" id="transparency">
+<div class="section-inner">
+ <div class="section-heading">
+  <div class="eyebrow">Clarity is part of the experience</div>
+  <h2>TRANSPARENCY MATTERS</h2>
+  <p>Know What You Enjoy.</p>
+ </div>
+ <p class="trans-intro">We believe that enjoying something begins with knowing what goes into it. Take a closer look at the key ingredients behind each CRAVÉ signature.</p>
+ <div class="trans-grid">
+  <article class="trans-item">
+   <div class="trans-number">01 — THE DEEP ONE</div>
+   <h3>Midnight Velvet</h3>
+   <p>Rich, simple and thoughtfully balanced.</p>
+   <p><strong>Key ingredients:</strong> Cocoa, pumpkin seeds and dates.</p>
+  </article>
+  <article class="trans-item">
+   <div class="trans-number">02 — THE CRUNCHY ONE</div>
+   <h3>Golden Crunch</h3>
+   <p>A little contrast, a little texture, a lot of character.</p>
+   <p><strong>Key ingredients:</strong> Cocoa, roasted almonds and dates.</p>
+  </article>
+  <article class="trans-item">
+   <div class="trans-number">03 — THE FRUITY ONE</div>
+   <h3>Berry Eclipse</h3>
+   <p>A bright fruit note alongside a rich cocoa base.</p>
+   <p><strong>Key ingredients:</strong> Cocoa, freeze-dried berries and vitamin D-fortified milk powder.</p>
+  </article>
+  <article class="trans-item">
+   <div class="trans-number">A NOTE FROM CRAVÉ</div>
+   <h3>Know Before You Enjoy.</h3>
+   <p>These are key ingredient highlights, not a complete ingredient or allergen declaration. Please refer to the product packaging for the full ingredient list and allergen information.</p>
+  </article>
+ </div>
+ <p class="trans-note">Thoughtful choices. Clear information. A better-informed indulgence.</p>
+</div>
+</section>
+
+<section class="section ticket-section" id="ticket">
+<div class="section-inner">
+ <div class="ticket-frame">
+  <div class="ticket-inside">
+   <div class="ticket-seal">CÉ</div>
+   <div class="eyebrow" style="margin-top:26px">A little something extra</div>
+   <h2>The Golden Ticket.</h2>
+   <p>Some details make an experience memorable. The Golden Ticket is our little signature touch — a reminder that the best moments are often found in the details.</p>
+   <button class="ticket-button" id="ticketButton">Discover the Golden Ticket</button>
+   <div class="ticket-reveal" id="ticketReveal">A little golden moment, tucked into the CRAVÉ experience. Keep an eye out for yours.</div>
+  </div>
+ </div>
+</div>
+</section>
+
+<section class="section shop" id="shop">
+<div class="section-inner">
+ <div class="section-heading">
+  <div class="eyebrow">Your CRAVÉ selection</div>
+  <h2>Make It Yours.</h2>
+  <p>Your favourites, gathered in one place.</p>
+ </div>
+ <p class="shop-intro">Choose your favourite signatures. Every bar is 80g and AED 20. Your bag will calculate your selection as you go.</p>
+ <div class="shop-layout">
+  <div class="shop-list">
+   <div class="shop-row">
+    <div><h3>Midnight Velvet</h3><p>Cocoa · Pumpkin seeds · Dates</p></div>
+    <div class="shop-price">AED 20</div>
+    <button data-add="Midnight Velvet">Add +</button>
+   </div>
+   <div class="shop-row">
+    <div><h3>Golden Crunch</h3><p>Cocoa · Roasted almonds · Dates</p></div>
+    <div class="shop-price">AED 20</div>
+    <button data-add="Golden Crunch">Add +</button>
+   </div>
+   <div class="shop-row">
+    <div><h3>Berry Eclipse</h3><p>Cocoa · Freeze-dried berries · Fortified milk powder</p></div>
+    <div class="shop-price">AED 20</div>
+    <button data-add="Berry Eclipse">Add +</button>
+   </div>
+  </div>
+
+  <aside class="cart-panel" id="bag">
+   <div class="eyebrow">Your selection</div>
+   <h3>Your Bag.</h3>
+   <div class="cart-items" id="cartItems"><div class="empty-cart">Your bag is waiting for something lovely.</div></div>
+   <div class="cart-total"><span>Total</span><span id="cartTotal">AED 0</span></div>
+   <button class="checkout" id="checkout" disabled>Continue to order enquiry</button>
+   <p class="cart-disclaimer">This is an order enquiry, not an online payment. Your order is not confirmed until arrangements are agreed.</p>
+  </aside>
+ </div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="footer-inner">
+ <a class="footer-brand" href="#home">CRAV<span>É</span></a>
+ <div class="footer-copy">WHERE INDULGENCE MEETS INTENTION.</div>
+ <a class="footer-top" href="#home">Return to the beginning ↑</a>
+</div>
+</footer>
+
+<div class="toast" id="toast">Added to your bag.</div>
+
+<script>
+const navLinks=document.getElementById('navLinks');
+document.getElementById('menuButton').addEventListener('click',()=>{
+ navLinks.classList.toggle('open');
+});
+navLinks.querySelectorAll('a').forEach(link=>{
+ link.addEventListener('click',()=>navLinks.classList.remove('open'));
+});
+
+document.querySelectorAll('.ingredient-toggle').forEach(button=>{
+ button.addEventListener('click',()=>{
+  const panel=button.nextElementSibling;
+  const opened=panel.classList.toggle('open');
+  button.setAttribute('aria-expanded',String(opened));
+  button.querySelector('span').textContent=opened?'−':'＋';
+ });
+});
+
+document.getElementById('ticketButton').addEventListener('click',()=>{
+ const panel=document.getElementById('ticketReveal');
+ const opened=panel.classList.toggle('open');
+ document.getElementById('ticketButton').textContent=opened?'Close the reveal':'Discover the Golden Ticket';
+});
+
+const prices={
+ 'Midnight Velvet':20,
+ 'Golden Crunch':20,
+ 'Berry Eclipse':20
+};
+const cart={};
+const cartItems=document.getElementById('cartItems');
+const cartTotal=document.getElementById('cartTotal');
+const bagCount=document.getElementById('bagCount');
+const checkout=document.getElementById('checkout');
+const toast=document.getElementById('toast');
+let toastTimer;
+
+function showToast(message){
+ toast.textContent=message;
+ toast.classList.add('show');
+ clearTimeout(toastTimer);
+ toastTimer=setTimeout(()=>toast.classList.remove('show'),1900);
+}
+function addItem(name){
+ cart[name]=(cart[name]||0)+1;
+ renderCart();
+ showToast(name+' added to your bag.');
+}
+function changeItem(name,amount){
+ cart[name]=(cart[name]||0)+amount;
+ if(cart[name]<=0)delete cart[name];
+ renderCart();
+}
+function renderCart(){
+ const names=Object.keys(cart);
+ const count=names.reduce((sum,name)=>sum+cart[name],0);
+ const total=names.reduce((sum,name)=>sum+prices[name]*cart[name],0);
+ bagCount.textContent=count;
+ cartTotal.textContent='AED '+total;
+ checkout.disabled=count===0;
+
+ if(!names.length){
+  cartItems.innerHTML='<div class="empty-cart">Your bag is waiting for something lovely.</div>';
+  return;
+ }
+
+ cartItems.innerHTML=names.map(name=>`
+  <div class="cart-line">
+   <div>${name}
+    <small>AED ${prices[name]} each</small>
+    <div class="cart-line-actions">
+     <button type="button" data-minus="${name}" aria-label="Remove one">−</button>
+     <span>${cart[name]}</span>
+     <button type="button" data-plus="${name}" aria-label="Add one">＋</button>
+    </div>
+   </div>
+   <strong>AED ${prices[name]*cart[name]}</strong>
+  </div>
+ `).join('');
+
+ cartItems.querySelectorAll('[data-minus]').forEach(button=>{
+  button.addEventListener('click',()=>changeItem(button.dataset.minus,-1));
+ });
+ cartItems.querySelectorAll('[data-plus]').forEach(button=>{
+  button.addEventListener('click',()=>addItem(button.dataset.plus));
+ });
+}
+
+document.querySelectorAll('[data-add]').forEach(button=>{
+ button.addEventListener('click',()=>addItem(button.dataset.add));
+});
+
+checkout.addEventListener('click',()=>{
+ const names=Object.keys(cart);
+ const total=names.reduce((sum,name)=>sum+prices[name]*cart[name],0);
+ const order=names.map(name=>name+' x '+cart[name]+' — AED '+prices[name]*cart[name]).join('\n');
+ const message='Hello CRAVÉ! I would like to enquire about this order:\n\n'+order+'\n\nTotal: AED '+total+'\n\nPlease let me know how to proceed.';
+ window.open('https://wa.me/?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
+});
+</script>
+</body>
+</html>
